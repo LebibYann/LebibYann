@@ -27,8 +27,10 @@ and payment verification flows built on Twilio Lookup.
 
 ## 📂 Featured Projects  
 
-- 🤟 [**TrioSigno**](https://github.com/EIP-TEK89/trio-signo-fullstack) – TrioSigno is an interactive platform dedicated to learning French Sign Language (LSF).
-- 🌐 [**Area**](https://github.com/LebibYann/Area) – Area aims to build a platform that allows users to connect different services and automate tasks between them similar to IFTTT or Zapier.
+- 🤟 [**TrioSigno**](https://github.com/LebibYann/TrioSignoMobile) – Epitech final-year project: learn French Sign Language with real-time sign recognition, on web and mobile. I was the main developer of the mobile app (React Native, Expo, TypeScript). Other parts: [EIP-TEK89](https://github.com/EIP-TEK89/trio-signo-fullstack).
+- 🏛️ [**GeneWeb modernization**](https://github.com/LebibYann/Legacy) – Gradually replacing a genealogy app written in OCaml with FastAPI and SvelteKit, while the original keeps running behind a fallback proxy. I set up the back end foundation, the API contract, the tests of the OCaml engine and the CI.
+- ☁️ [**InfraAsCode**](https://github.com/LebibYann/InfraAsCode) – Terraform and Helm on Google Cloud: private GKE cluster, Cloud SQL, self-hosted GitHub Actions runners that scale with the job queue, and a NestJS API.
+- 🌐 [**Area**](https://github.com/LebibYann/Area) – IFTTT / Zapier-style automation platform (NestJS, React, Flutter). I built most of the web client.
 
 ---
 
